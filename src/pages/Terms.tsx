@@ -92,11 +92,11 @@ export function Terms() {
 
         <section>
           <h2 className="text-xl font-semibold mb-3" style={{ color: '#f5f5f5' }}>
-            6. Governing Law
+            6. Binding Terms
           </h2>
           <p>
-            These terms are governed by Belgian law. Disputes shall be resolved
-            in the courts of Belgium.
+            This page is part of a portfolio demo. The binding terms for GrowthSite
+            services are published on risesitelab.com.
           </p>
         </section>
       </div>
