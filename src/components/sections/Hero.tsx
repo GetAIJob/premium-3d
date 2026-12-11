@@ -115,7 +115,7 @@ export function Hero() {
                   delay: 0.6 + lineIdx * 0.15,
                   ease: 'easeOut',
                 }}
-                className="flex justify-center gap-[0.25em] flex-wrap"
+                className="flex justify-center gap-[0.25em] flex-wrap text-5xl md:text-7xl lg:text-[6.5rem]"
               >
                 {line.map((word, wi) => (
                   <span
