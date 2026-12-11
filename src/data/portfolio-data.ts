@@ -113,11 +113,11 @@ export const portfolioItems: PortfolioItem[] = [
   },
   {
     id: '11',
-    title: 'GrowthSite Lab Portfolio',
+    title: 'GrowthSite Portfolio',
     category: 'Agency Portfolio',
     tag: 'Premium',
     url: 'https://portfolio.risesitelab.com/',
-    description: 'GrowthSite Lab flagship 3D portfolio — R3F + GSAP + i18n (EN/NL/FR/IT)',
+    description: 'GrowthSite flagship 3D portfolio — R3F + GSAP + i18n (EN/NL/FR/IT)',
     tech: ['React', 'Three.js', 'GSAP', 'i18n'],
     colSpan: 4,
     rowSpan: 1,
@@ -154,7 +154,7 @@ export const techSlides: TechSlide[] = [
     icon: 'Globe',
     title: 'Global Performance',
     subtitle: 'The Infrastructure',
-    body: 'Speed without compromise. Through texture baking and edge-delivery via Cloudflare, we deliver complex 3D visuals that load in under 2 seconds worldwide.',
+    body: 'Speed without compromise. Through texture baking and edge-delivery via Cloudflare, we deliver complex 3D visuals that load in under 2 seconds.',
     tag: '04 / EDGE',
   },
 ]

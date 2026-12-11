@@ -1,4 +1,4 @@
-import { MessageCircle, Mail } from 'lucide-react'
+import { ArrowUpRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 
 export function Footer() {
@@ -27,7 +27,7 @@ export function Footer() {
               className="text-sm font-semibold tracking-[0.15em] uppercase"
               style={{ color: '#f5f5f5' }}
             >
-              GrowthSite Lab
+              GrowthSite
             </span>
           </div>
           <p
@@ -49,9 +49,9 @@ export function Footer() {
           </p>
           <div className="flex flex-col gap-3">
             <a
-              href="https://wa.me/32471725086"
+              href="https://risesitelab.com/#contact"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className="flex items-center gap-2.5 text-sm transition-colors duration-200"
               style={{ color: 'rgba(255,255,255,0.45)' }}
               onMouseEnter={(e) => (e.currentTarget.style.color = '#00FFFF')}
@@ -59,20 +59,8 @@ export function Footer() {
                 (e.currentTarget.style.color = 'rgba(255,255,255,0.45)')
               }
             >
-              <MessageCircle size={14} />
-              <span>+32 471 72 50 86</span>
-            </a>
-            <a
-              href="mailto:hello@risesitelab.com"
-              className="flex items-center gap-2.5 text-sm transition-colors duration-200"
-              style={{ color: 'rgba(255,255,255,0.45)' }}
-              onMouseEnter={(e) => (e.currentTarget.style.color = '#00FFFF')}
-              onMouseLeave={(e) =>
-                (e.currentTarget.style.color = 'rgba(255,255,255,0.45)')
-              }
-            >
-              <Mail size={14} />
-              <span>hello@risesitelab.com</span>
+              <span>Contact the studio</span>
+              <ArrowUpRight size={14} />
             </a>
           </div>
         </div>
@@ -119,7 +107,13 @@ export function Footer() {
           className="text-xs"
           style={{ color: 'rgba(255,255,255,0.2)' }}
         >
-          © {year} GrowthSite Lab — risesitelab.com. All rights reserved.
+          © {year} GrowthSite. All rights reserved.{' '}
+          <span style={{ color: '#a3a3a3' }}>
+            Built by{' '}
+            <a href="https://risesitelab.com/" rel="noopener" style={{ color: '#a3a3a3', textDecoration: 'underline' }}>
+              GrowthSite
+            </a>
+          </span>
         </p>
         <p
           className="text-xs tracking-wider uppercase"

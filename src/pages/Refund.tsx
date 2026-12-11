@@ -64,7 +64,15 @@ export function Refund() {
           </h2>
           <p>
             If you believe delivered work does not meet the agreed specification,
-            contact us within 14 days of delivery at hello@risesitelab.com. We will
+            contact us within 14 days of delivery via the{' '}
+            <a
+              href="https://risesitelab.com/#contact"
+              target="_blank"
+              rel="noopener"
+              style={{ color: '#00FFFF' }}
+            >
+              contact form
+            </a>. We will
             review and offer revisions or a partial refund as appropriate.
           </p>
         </section>
@@ -86,11 +94,13 @@ export function Refund() {
           </h2>
           <p>
             To request a refund:{' '}
-            <a
-              href="mailto:hello@risesitelab.com"
+<a
+              href="https://risesitelab.com/#contact"
+              target="_blank"
+              rel="noopener"
               style={{ color: '#00FFFF' }}
             >
-              hello@risesitelab.com
+              Contact the studio ↗
             </a>
           </p>
         </section>

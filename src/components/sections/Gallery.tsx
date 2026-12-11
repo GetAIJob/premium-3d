@@ -3,7 +3,7 @@ import { motion } from 'framer-motion'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { useGSAP } from '@gsap/react'
-import { ExternalLink, ArrowUpRight } from 'lucide-react'
+import { ArrowUpRight } from 'lucide-react'
 import { portfolioItems } from '@/data/portfolio-data'
 
 gsap.registerPlugin(ScrollTrigger)
@@ -274,31 +274,6 @@ export function Gallery() {
         ))}
       </div>
 
-      {/* View all CTA */}
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: '-10%' as const }}
-        transition={{ duration: 0.6, delay: 0.3 }}
-        className="flex justify-center mt-16"
-      >
-        <a
-          href="https://risesitelab.com"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="group flex items-center gap-3 text-sm font-medium tracking-wider uppercase transition-all duration-300"
-          style={{ color: 'rgba(255,255,255,0.4)' }}
-          onMouseEnter={(e) =>
-            (e.currentTarget.style.color = '#00FFFF')
-          }
-          onMouseLeave={(e) =>
-            (e.currentTarget.style.color = 'rgba(255,255,255,0.4)')
-          }
-        >
-          <span>View All Projects</span>
-          <ExternalLink size={14} />
-        </a>
-      </motion.div>
     </section>
   )
 }

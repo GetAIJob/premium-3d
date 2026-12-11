@@ -3,7 +3,7 @@ import { motion } from 'framer-motion'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { useGSAP } from '@gsap/react'
-import { MessageCircle, Mail, ArrowUpRight } from 'lucide-react'
+import { ArrowUpRight } from 'lucide-react'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -75,9 +75,9 @@ export function Contact() {
           {/* Contact CTAs */}
           <div className="flex items-center justify-center gap-4 flex-wrap">
             <a
-              href="https://wa.me/32471725086"
+              href="https://risesitelab.com/#contact"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className="group flex items-center gap-3 px-8 py-4 text-sm font-semibold tracking-wider uppercase transition-all duration-300"
               style={{
                 background: 'rgba(0,255,255,0.08)',
@@ -93,29 +93,8 @@ export function Contact() {
                 e.currentTarget.style.boxShadow = 'none'
               }}
             >
-              <MessageCircle size={16} />
-              <span>WhatsApp</span>
+              <span>Start a project</span>
               <ArrowUpRight size={14} className="opacity-60" />
-            </a>
-
-            <a
-              href="mailto:hello@risesitelab.com"
-              className="group flex items-center gap-3 px-8 py-4 text-sm font-semibold tracking-wider uppercase transition-all duration-300"
-              style={{
-                border: '1px solid rgba(255,255,255,0.1)',
-                color: 'rgba(255,255,255,0.5)',
-              }}
-              onMouseEnter={(e) => {
-                e.currentTarget.style.borderColor = 'rgba(255,255,255,0.25)'
-                e.currentTarget.style.color = '#f5f5f5'
-              }}
-              onMouseLeave={(e) => {
-                e.currentTarget.style.borderColor = 'rgba(255,255,255,0.1)'
-                e.currentTarget.style.color = 'rgba(255,255,255,0.5)'
-              }}
-            >
-              <Mail size={16} />
-              <span>hello@risesitelab.com</span>
             </a>
           </div>
 

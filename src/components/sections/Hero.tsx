@@ -79,7 +79,7 @@ export function Hero() {
           className="text-[10px] tracking-[0.4em] uppercase"
           style={{ color: 'rgba(0,255,255,0.5)' }}
         >
-          GrowthSite Lab
+          GrowthSite
         </span>
         <div
           className="w-12 h-px"
@@ -127,6 +127,8 @@ export function Hero() {
                     }
                   >
                     {word}
+                    {/* real space between words for textContent / a11y; collapsed at line end */}
+                    {lineIdx < 2 || wi < line.length - 1 ? ' ' : null}
                   </span>
                 ))}
               </motion.div>

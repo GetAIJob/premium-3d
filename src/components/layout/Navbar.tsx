@@ -76,7 +76,7 @@ export function Navbar() {
               className="text-sm font-semibold tracking-[0.15em] uppercase transition-colors duration-300 group-hover:text-[#00FFFF]"
               style={{ color: '#f5f5f5' }}
             >
-              GrowthSite Lab
+              GrowthSite
             </span>
           </button>
 
@@ -100,9 +100,9 @@ export function Navbar() {
             ))}
 
             <a
-              href="https://wa.me/32471725086"
+              href="https://risesitelab.com/#contact"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className="text-xs tracking-[0.3em] uppercase px-5 py-2.5 transition-all duration-200"
               style={{
                 background: 'rgba(0,255,255,0.08)',

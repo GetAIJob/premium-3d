@@ -44,8 +44,15 @@ export function Privacy() {
             1. Data Controller
           </h2>
           <p>
-            GrowthSite Lab (risesitelab.com) is the data controller. Contact:
-            hello@risesitelab.com · +32 471 72 50 86.
+            GrowthSite (risesitelab.com) is the data controller. Contact:{' '}
+            <a
+              href="https://risesitelab.com/#contact"
+              target="_blank"
+              rel="noopener"
+              style={{ color: '#00FFFF' }}
+            >
+              contact form
+            </a>.
           </p>
         </section>
 
@@ -99,7 +106,15 @@ export function Privacy() {
           </h2>
           <p>
             Under the GDPR you have the right to access, correct, delete, or port your
-            data. To exercise any right, email hello@risesitelab.com. We will respond
+            data. To exercise any right, use the{' '}
+            <a
+              href="https://risesitelab.com/#contact"
+              target="_blank"
+              rel="noopener"
+              style={{ color: '#00FFFF' }}
+            >
+              contact form
+            </a>. We will respond
             within 30 days.
           </p>
         </section>
@@ -126,11 +141,13 @@ export function Privacy() {
           </h2>
           <p>
             For any privacy questions:{' '}
-            <a
-              href="mailto:hello@risesitelab.com"
+<a
+              href="https://risesitelab.com/#contact"
+              target="_blank"
+              rel="noopener"
               style={{ color: '#00FFFF' }}
             >
-              hello@risesitelab.com
+              Contact the studio ↗
             </a>
           </p>
         </section>

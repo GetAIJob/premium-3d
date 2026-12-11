@@ -2,7 +2,6 @@ import { Routes, Route } from 'react-router-dom'
 import { Cursor } from '@/components/layout/Cursor'
 import { Navbar } from '@/components/layout/Navbar'
 import { Footer } from '@/components/layout/Footer'
-import { WhatsAppCTA } from '@/components/ui/WhatsAppCTA'
 import { Hero } from '@/components/sections/Hero'
 import { TechStack } from '@/components/sections/TechStack'
 import { Gallery } from '@/components/sections/Gallery'
@@ -34,7 +33,6 @@ function App() {
         <Route path="/refund" element={<Refund />} />
       </Routes>
       <Footer />
-      <WhatsAppCTA />
     </>
   )
 }

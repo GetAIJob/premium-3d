@@ -41,7 +41,7 @@ export function Terms() {
             1. Agreement
           </h2>
           <p>
-            By engaging GrowthSite Lab you agree to these Terms of Service. These
+            By engaging GrowthSite you agree to these Terms of Service. These
             terms govern all web design, development, and deployment projects.
           </p>
         </section>
@@ -51,7 +51,7 @@ export function Terms() {
             2. Services
           </h2>
           <p>
-            GrowthSite Lab provides custom website design, development, and hosting
+            GrowthSite provides custom website design, development, and hosting
             services. The exact scope is defined per project in a written proposal
             agreed upon before work begins.
           </p>
@@ -74,7 +74,7 @@ export function Terms() {
           </h2>
           <p>
             Upon full payment, the client receives full ownership of the delivered
-            website assets. GrowthSite Lab retains the right to display the work
+            website assets. GrowthSite retains the right to display the work
             in its portfolio.
           </p>
         </section>
@@ -84,7 +84,7 @@ export function Terms() {
             5. Limitation of Liability
           </h2>
           <p>
-            GrowthSite Lab is not liable for indirect damages, lost revenue, or
+            GrowthSite is not liable for indirect damages, lost revenue, or
             third-party service outages. Our liability is limited to the amount
             paid for the specific project.
           </p>
