@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.wrangler/
+tmp/
+*.log
+# operator note (contains personal contact data) - kept locally, never committed
+DEPLOYMENT_SUMMARY.txt
