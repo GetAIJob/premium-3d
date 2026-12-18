@@ -5,3 +5,14 @@ tmp/
 *.log
 # operator note (contains personal contact data) - kept locally, never committed
 DEPLOYMENT_SUMMARY.txt
+
+# operator files (never publish)
+OFFER_*
+OFFER.pdf
+REPORT.md
+PLAN.md
+IMAGE_MANIFEST.md
+FOLLOWUP_*
+INVOICE.md
+PAYMENT_MESSAGE.txt
+CREDENTIALS.md
