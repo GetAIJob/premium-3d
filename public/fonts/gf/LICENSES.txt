@@ -1,0 +1,1 @@
+Fonts downloaded from Google Fonts and self-hosted. All families used are open source (SIL Open Font License 1.1 or Apache 2.0).
