@@ -12,6 +12,15 @@
   font-weight: 400 600;
   font-display: swap;
 }
+/* Metric match for the swap: Instrument Serif is 82% as wide as Times (Liberation Serif and Tinos share its widths). */
+@font-face {
+  font-family: 'Instrument Serif Fallback';
+  src: local('Times New Roman'), local('Liberation Serif'), local('Tinos');
+  size-adjust: 81.7%;
+  ascent-override: 121.17%;
+  descent-override: 37.94%;
+  line-gap-override: 0%;
+}
 @font-face {
   font-family: 'Inter Fallback';
   src: local('Arial');
@@ -27,7 +36,7 @@
 html { scroll-behavior: smooth; scroll-padding-top: 84px; -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--bg-page); color: var(--text-primary); font: 400 1.0625rem/1.6 'Inter', 'Inter Fallback', system-ui, sans-serif; overflow-x: clip; }
 html:has(dialog[open]) { overflow: hidden; }
-h1, h2, h3 { font-family: 'Instrument Serif', Georgia, 'Times New Roman', serif; font-weight: 400; line-height: 1.08; margin: 0; text-wrap: balance; }
+h1, h2, h3 { font-family: 'Instrument Serif', 'Instrument Serif Fallback', Georgia, serif; font-weight: 400; line-height: 1.08; margin: 0; text-wrap: balance; }
 h1 { font-size: clamp(2.5rem, 7vw, 5.5rem); letter-spacing: -0.015em; }
 h2 { font-size: clamp(2rem, 4.2vw, 3.25rem); }
 h3 { font-size: 1.85rem; }
@@ -70,7 +79,7 @@ main:focus { outline: none; }
 
 .hero { padding: clamp(1.5rem, 3vw, 2rem) 0 3rem; overflow: hidden; }
 .hero-copy { text-align: center; }
-.hero h1 { max-width: 22ch; margin-inline: auto; }
+.hero h1 { max-width: 10.12em; margin-inline: auto; }
 .lead { text-wrap: balance; margin: 1rem auto 0; max-width: 34rem; color: var(--text-secondary); font-size: 1.125rem; }
 .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; margin-top: 1.25rem; }
 
@@ -95,7 +104,7 @@ main:focus { outline: none; }
 .caption span { color: var(--text-secondary); font-size: 0.9rem; }
 
 .section { padding: clamp(3.5rem, 8vw, 6rem) 0; }
-.section h2 { max-width: 30ch; }
+.section h2 { max-width: 13.8em; }
 .section-intro { margin-top: 1rem; max-width: 40rem; color: var(--text-secondary); }
 .filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 2rem; }
 .filters button { min-height: 44px; padding: 0 1.15rem; border: 1px solid var(--border-control); border-radius: 999px; background: transparent; color: var(--text-primary); font: 500 0.95rem 'Inter', 'Inter Fallback', sans-serif; cursor: pointer; transition: background-color 180ms, color 180ms; }
