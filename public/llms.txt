@@ -29,4 +29,4 @@ Written case studies: https://portfolio.risesitelab.com/
 - [Léa Maquillage Permanent](https://lea-maquillage-nice.risesitelab.com/): permanent make-up website. Concept build (demo business).
 - [Studio Confidence](https://studio-confidence.risesitelab.com/): brow studio website. Concept build (demo business).
 - [Cabiria Tattoo](https://cabiria-tattoo-naples.risesitelab.com/): fineline tattoo website. Concept build (demo business).
-- [Gallo Beauty](https://gallo-beauty.risesitelab.com/): hair salon website. Studio concept.
+- [Setaluce](https://setaluce.risesitelab.com/): hair salon website. Concept build (demo business).

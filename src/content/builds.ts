@@ -27,7 +27,7 @@ const STATIC = ['HTML', 'CSS', 'JavaScript']
 const caseStudy = (slug: string) => `https://risesitelab.com/case-studies/${slug}`
 
 function build(b: Omit<Build, 'url' | 'caseLive' | 'status' | 'caseUrl'>, demo = false, caseSlug?: string): Build {
-  return { ...b, status: demo ? 'Concept build (demo business)' : 'Studio concept', url: site(b.slug), caseUrl: caseSlug && caseStudy(caseSlug), caseLive: false }
+  return { ...b, status: demo ? 'Concept build (demo business)' : 'Studio concept', url: site(b.slug), caseUrl: caseSlug && caseStudy(caseSlug), caseLive: Boolean(caseSlug) }
 }
 
 export const builds: Build[] = [
@@ -177,14 +177,14 @@ export const builds: Build[] = [
   ),
   build(
     {
-      slug: 'gallo-beauty',
-      name: 'Gallo Beauty',
+      slug: 'setaluce',
+      name: 'Setaluce',
       type: 'hair salon',
       group: 'local',
-      text: 'An Italian hair salon site for Palermo with a flowing 3D silk backdrop behind the headline. Services, a gallery of looks and an appointment request form follow in soft blush and gold, designed for phones first. Opening hours and the privacy note close it.',
+      text: 'An Italian hair salon concept set in Palermo, with a flowing 3D silk backdrop behind the headline. Three services with starting prices, a gallery and a demo request form follow in soft blush and gold, designed for phones first.',
       stack: ['React', 'Three.js', 'Vite'],
     },
-    false,
+    true,
     'hair-salon-website',
   ),
 ]
