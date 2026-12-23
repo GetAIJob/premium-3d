@@ -75,6 +75,8 @@ export function Ring() {
   const onMove = (e: PointerEvent) => {
     const d = drag.current
     if (!d) return
+    // The button was released outside the stage before the drag captured the pointer.
+    if (e.buttons === 0) return onUp()
     const dx = e.clientX - d.x
     if (!d.active) {
       // Horizontal only: a mostly vertical gesture stays a page scroll.

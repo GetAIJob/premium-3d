@@ -144,7 +144,8 @@ export default function RingScene({ ring, onReady }: { ring: Ring; onReady: (rea
       start: 'top top',
       end: 'bottom top',
       scrub: true,
-      onUpdate: (self) => ring.setScroll(self.progress * 2),
+      // Whole items only, so the ring never rests between two; move() eases each step.
+      onUpdate: (self) => ring.setScroll(Math.round(self.progress * 2)),
     })
     // enable() on an already enabled ScrollTrigger stacks its timers, so it is only called when parked.
     let sleep = 0

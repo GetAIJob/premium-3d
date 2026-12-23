@@ -71,7 +71,7 @@ main:focus { outline: none; }
 .hero { padding: clamp(1.5rem, 3vw, 2rem) 0 3rem; overflow: hidden; }
 .hero-copy { text-align: center; }
 .hero h1 { max-width: 22ch; margin-inline: auto; }
-.lead { margin: 1rem auto 0; max-width: 34rem; color: var(--text-secondary); font-size: 1.125rem; }
+.lead { text-wrap: balance; margin: 1rem auto 0; max-width: 34rem; color: var(--text-secondary); font-size: 1.125rem; }
 .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; margin-top: 1.25rem; }
 
 .ring { margin-top: 1.25rem; }
