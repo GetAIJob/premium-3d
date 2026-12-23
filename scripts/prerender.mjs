@@ -29,6 +29,9 @@ html = html.replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/script
   if (images !== builds.length) throw new Error(`prerender: ItemList has ${images} items, builds.ts has ${builds.length}`)
   return open + JSON.stringify(data) + close
 })
+// The stylesheet is small; inlining it removes the only render-blocking request.
+html = html.replace(/<link rel="stylesheet" crossorigin href="(\/assets\/[^"]+\.css)">/, (_, href) => `<style>${readFileSync(resolve(root, 'dist' + href), 'utf8').trim()}</style>`)
+if (!html.includes('<style>')) throw new Error('prerender: stylesheet not inlined')
 writeFileSync(htmlPath, html)
 rmSync(ssrDir, { recursive: true, force: true })
 console.log(`prerender: injected ${markup.length} characters of markup, ${images} ItemList images`)
