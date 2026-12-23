@@ -1,0 +1,13 @@
+/* "Daylight gallery" tokens. theme-color, 404, favicon, OG and the kit palette follow these. */
+:root {
+  --bg-page: #f3f1fb;
+  --bg-card: #ffffff;
+  --bg-raised: #e9e5f8;
+  --text-primary: #1b1642;
+  --text-secondary: #4a4670;
+  --accent: #4f39d9;
+  --accent-hover: #3f2bc0;
+  --accent-2: #c2255c;
+  --border-control: #6e69a0;
+  --border-card: #d8d3ee;
+}
